@@ -39,6 +39,20 @@ if (paperDemos.length) {
   updateDemos();
 }
 
+// Fade the lower edge only while more news is available.
+const newsScroll = document.querySelector('.news-scroll');
+if (newsScroll) {
+  const updateNewsFade = () => {
+    const remaining = newsScroll.scrollHeight - newsScroll.clientHeight - newsScroll.scrollTop;
+    newsScroll.classList.toggle('has-more', remaining > 1);
+  };
+  newsScroll.addEventListener('scroll', updateNewsFade, { passive: true });
+  const observer = new ResizeObserver(updateNewsFade);
+  observer.observe(newsScroll);
+  observer.observe(newsScroll.querySelector('.news-list'));
+  updateNewsFade();
+}
+
 // Native horizontal scrolling also works without JavaScript.
 const researchTrack = document.querySelector('.research-track');
 if (researchTrack) {
@@ -49,6 +63,7 @@ if (researchTrack) {
   const updateControls = () => {
     const limit = researchTrack.scrollWidth - researchTrack.clientWidth;
     controls.hidden = limit <= 1;
+    researchTrack.tabIndex = controls.hidden ? -1 : 0;
     previous.disabled = researchTrack.scrollLeft <= 1;
     next.disabled = researchTrack.scrollLeft >= limit - 1;
   };
