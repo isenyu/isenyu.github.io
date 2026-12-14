@@ -21,11 +21,18 @@
 <div class="profile-links"><a target="_blank" rel="noopener noreferrer" href="https://scholar.google.com/citations?user=p-L0lBYAAAAJ"><img src="assets/scholar.svg" alt="" width="16" height="16">Google Scholar</a><a target="_blank" rel="noopener noreferrer" href="https://github.com/isenyu"><img src="assets/github.svg" alt="" width="16" height="16">GitHub</a></div>
 </aside>
 <div class="content">
-<nav aria-label="Main navigation"><a href="index.html">About</a><a href="publication.html">Publications</a><a href="service.html" aria-current="page">Activities</a></nav>
+<nav aria-label="Main navigation"><a href="index.html">About</a><a href="publication.html">Publications</a><a href="service.html" aria-current="page">Academic Service</a></nav>
 <main id="main" class="services-page">
 <header class="services-intro">
 <h1>Academic Activities</h1>
 <p>Research talks, tutorials, conference organization, and peer review.</p>
+<div class="service-index" role="navigation" aria-label="Academic service sections">
+  <a href="#engagement-title">Talks &amp; Tutorials</a>
+  <span aria-hidden="true">|</span>
+  <a href="#organization-title">Conference Organization</a>
+  <span aria-hidden="true">|</span>
+  <a href="#reviewing-title">Peer Review</a>
+</div>
 </header>
 
 <section class="service-section" aria-labelledby="engagement-title">
@@ -95,8 +102,8 @@
 </p>
 <div class="reviewer-grid">
 <div class="reviewer-panel">
-<h3>Conferences</h3>
-<ul class="reviewer-list">
+<h3 id="review-conferences">Conferences</h3>
+<ul class="reviewer-list" tabindex="0" aria-labelledby="review-conferences">
 <li><span>Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong></span> <span class="review-since">since 2024</span></li>
 <li><span>International Conference on Machine Learning <strong>(ICML)</strong></span> <span class="review-since">since 2024</span></li>
 <li><span>International Conference on Learning Representations <strong>(ICLR)</strong></span> <span class="review-since">since 2024</span></li>
@@ -111,8 +118,8 @@
 </ul>
 </div>
 <div class="reviewer-panel">
-<h3>Journals</h3>
-<ul class="reviewer-list">
+<h3 id="review-journals">Journals</h3>
+<ul class="reviewer-list" tabindex="0" aria-labelledby="review-journals">
 <li><span>IEEE Transactions on Neural Networks and Learning Systems <strong>(IEEE TNNLS)</strong></span></li>
 <li><span>IEEE Transactions on Fuzzy Systems <strong>(IEEE TFS)</strong></span></li>
 <li><span>IEEE Transactions on Knowledge and Data Engineering <strong>(IEEE TKDE)</strong></span></li>
