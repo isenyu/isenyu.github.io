@@ -208,17 +208,14 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
 .services-intro p { color: var(--muted); font-size: 14px; }
 .services-page .service-section { margin-bottom: 32px; }
 .services-page h2 { scroll-margin-top: 25px; margin-bottom: 0; font-size: 19px; }
-.activity-list { list-style: none; margin: 0; padding: 0; }
+.activity-list { display: grid; gap: 20px; list-style: none; margin: 0; padding: 16px 0 4px; }
 .activity-list li {
   display: grid;
   grid-template-columns: 54px auto minmax(0, 1fr);
   align-items: baseline;
-  gap: 7px 12px;
+  gap: 5px 12px;
   margin: 0;
-  padding: 18px 0;
 }
-.activity-list li + li { border-top: 1px solid var(--line); }
-.activity-list li:last-child { padding-bottom: 4px; }
 .activity-list time { color: #526e81; font-size: 14px; font-variant-numeric: tabular-nums; }
 .activity-list h3 { grid-column: 2 / -1; margin: 0; color: var(--heading); font-size: 15px; text-wrap: pretty; }
 .activity-list h3 strong { white-space: nowrap; color: #345d74; }
@@ -261,7 +258,7 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
 .review-since { white-space: nowrap; color: #606f79; font-variant-numeric: tabular-nums; font-size: 12px; }
 @media (max-width: 640px) {
   .services-page h2 { font-size: 18px; gap: 12px; }
-  .activity-list li { grid-template-columns: auto minmax(0, 1fr); gap: 6px 12px; padding: 16px 0; }
+  .activity-list li { grid-template-columns: auto minmax(0, 1fr); }
   .activity-role { grid-row: 1; }
   .activity-list h3, .activity-list p, .activity-list .session-title { grid-column: 1 / -1; }
 }
